@@ -1,0 +1,23 @@
+{
+  "name": "subscription_tracker",
+  "version": "1.0.0",
+  "description": "An Express Backend to track subscriptions",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Express",
+    "subscriptions",
+    "backend",
+    "tracker"
+  ],
+  "author": "samonclique",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "eslint": "^9.37.0",
+    "globals": "^16.4.0"
+  }
+}
